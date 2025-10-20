@@ -336,8 +336,7 @@ class direction(object):
     """Return a string representation of the numerical direction."""
     return "%.0f degrees" % self._degrees
     
-  def compass( self ):
-    """Return the compass direction, e.g., "N", "ESE", etc.)."""
+def compass( self ):
     if not self._compass:
       degrees = 22.5 * round(self._degrees/22.5)
       if degrees == 360.0:
@@ -348,6 +347,7 @@ class direction(object):
             self._compass = name
             break
     return self._compass
+    """Return the compass direction, e.g., "N", "ESE", etc.)."""
 
 
 class precipitation(object):
